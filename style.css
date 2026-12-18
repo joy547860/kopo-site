@@ -1,6 +1,6 @@
 /* 基本設定：山吹色の背景＆読みやすさ重視 */
 :root {
-  --bg-color: #f8b500;        /* 山吹色 */
+  --bg-color: #ffffff;        /* 山吹色 */
   --text-color: #2f2a28;
   --main-color: #e06d1f;      /* 山吹色に馴染むあたたかいオレンジ */
   --main-dark: #b8510d;
