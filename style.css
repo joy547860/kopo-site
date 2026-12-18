@@ -1,6 +1,7 @@
-/* 基本設定：山吹色の背景＆読みやすさ重視 */
+/* 基本設定：背景塗りつぶし無し（白）＆読みやすさ重視 */
 :root {
-  --bg-color: #ffffff;        /* 山吹色 */
+  --bg-color: #ffffff;        /* 塗りつぶし無し（白） */
+  --yamabuki: #f8b500;        /* 山吹色アクセント */
   --text-color: #2f2a28;
   --main-color: #e06d1f;      /* 山吹色に馴染むあたたかいオレンジ */
   --main-dark: #b8510d;
@@ -43,16 +44,16 @@ a {
   text-align: center;
 }
 
-/* サブタイトル：1.5倍 */
+/* サブタイトル：全ページ0.75倍（PC: 1.68rem） */
 .site-subtitle {
-  font-size: 2.5rem;
-  color: #d99b00;
+  font-size: 1.68rem;
+  color: #16a34a;
   font-weight: bold;
   margin-bottom: 6px;
   letter-spacing: 0.03em;
 }
 
-/* 店名：1.5倍 */
+/* 店名 */
 .site-title {
   font-size: 3.15rem;
   font-weight: bold;
@@ -98,7 +99,7 @@ main {
   padding: 32px 0 56px;
 }
 
-/* ヒーロー（1.5倍指定） */
+/* ヒーロー */
 .hero {
   background-color: var(--accent-bg);
   border: 2px solid #d99b00;
@@ -169,7 +170,7 @@ main {
 h2 {
   font-size: 1.3rem;
   color: var(--main-dark);
-  border-bottom: 3px solid var(--bg-color);
+  border-bottom: 3px solid var(--yamabuki);
   padding-bottom: 6px;
   margin-bottom: 18px;
 }
@@ -201,7 +202,7 @@ h2 {
 .history-list dt {
   font-weight: bold;
   color: var(--main-dark);
-  border-left: 4px solid var(--bg-color);
+  border-left: 4px solid var(--yamabuki);
   padding-left: 10px;
   line-height: 1.4;
 }
@@ -326,7 +327,16 @@ h2 {
   color: #555;
 }
 
-/* スマホ向け調整（比率は維持） */
+/* サブタイトル色指定（優先度を明確化） */
+.site-header .site-subtitle .subtitle-green {
+  color: #16a34a;
+}
+
+.site-header .site-subtitle .subtitle-yamabuki {
+  color: #d99b00;
+}
+
+/* スマホ向け調整 */
 @media (max-width: 650px) {
   .photo-row {
     grid-template-columns: repeat(2, 1fr);
@@ -336,7 +346,7 @@ h2 {
     font-size: 2.5rem;
   }
   .site-subtitle {
-    font-size: 2.2rem;
+    font-size: 1.49rem;
   }
   .hero h1 {
     font-size: 1.8rem;
