@@ -1,12 +1,12 @@
-/* 基本設定：明るくポップ＆読みやすさ重視 */
+/* 基本設定：山吹色の背景＆読みやすさ重視 */
 :root {
-  --bg-color: #fffdf7;        /* 明るいクリーム */
+  --bg-color: #f8b500;        /* 山吹色 */
   --text-color: #2f2a28;
-  --main-color: #ff7f66;      /* コーラルピンク（ポップな主役） */
-  --main-dark: #e05a42;
-  --sub-color: #4ea89c;       /* ミントグリーン */
-  --accent-bg: #fff1d6;       /* やわらかいレモンイエロー */
-  --border-color: #f0dfd0;
+  --main-color: #e06d1f;      /* 山吹色に馴染むあたたかいオレンジ */
+  --main-dark: #b8510d;
+  --sub-color: #2f857b;       /* 引き締め用の深いグリーン */
+  --accent-bg: #fff8e1;       /* ヒーロー欄はやわらかいクリーム色 */
+  --border-color: #e6c675;
   --white: #ffffff;
 }
 
@@ -37,13 +37,13 @@ a {
 
 /* ヘッダー・ナビゲーション */
 .site-header {
-  background: linear-gradient(180deg, #fff5e4 0%, #ffffff 100%);
-  border-bottom: 3px solid #ffd5a5;
+  background-color: var(--white);
+  border-bottom: 3px solid #d99b00;
   padding: 22px 0 16px;
   text-align: center;
 }
 
-/* サブタイトル：1.25倍（0.95rem × 1.25 ≒ 1.19rem） */
+/* サブタイトル：1.25倍 */
 .site-subtitle {
   font-size: 1.19rem;
   color: var(--main-dark);
@@ -52,7 +52,7 @@ a {
   letter-spacing: 0.03em;
 }
 
-/* 店名：1.5倍（2.1rem × 1.5 = 3.15rem） */
+/* 店名：1.5倍 */
 .site-title {
   font-size: 3.15rem;
   font-weight: bold;
@@ -82,8 +82,8 @@ a {
   font-weight: bold;
   font-size: 0.95rem;
   color: var(--text-color);
-  background-color: #ffffff;
-  border: 2px solid #ffd5a5;
+  background-color: #fff8e1;
+  border: 2px solid #d99b00;
 }
 
 .site-nav a.current,
@@ -100,56 +100,27 @@ main {
 
 /* ヒーロー（1.5倍指定） */
 .hero {
-  background: linear-gradient(135deg, #fff1d6 0%, #e7f7f4 100%);
-  border: 2px solid #ffd5a5;
-  border-radius: 20px;
+  background-color: var(--accent-bg);
+  border: 2px solid #d99b00;
+  border-radius: 18px;
   padding: 34px 24px;
   text-align: center;
-  margin-bottom: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.08);
 }
 
 .hero h1 {
-  font-size: 2.18rem;        /* 約1.45rem × 1.5 */
+  font-size: 2.18rem;
   line-height: 1.35;
   margin-bottom: 14px;
   color: var(--main-dark);
 }
 
 .hero-lead {
-  font-size: 1.5rem;          /* 1rem × 1.5 */
+  font-size: 1.5rem;
   line-height: 1.65;
   font-weight: bold;
   color: #3a3432;
-}
-
-/* ゆるかわイラスト帯 */
-.illustration-strip {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  margin-bottom: 28px;
-}
-
-.illust-card {
-  background-color: var(--white);
-  border: 2px solid var(--border-color);
-  border-radius: 18px;
-  padding: 14px 10px;
-  text-align: center;
-  box-shadow: 0 4px 0 #f4e6d8;
-}
-
-.illust-card svg {
-  width: 96px;
-  height: 96px;
-  display: block;
-  margin: 0 auto 6px;
-}
-
-.illust-label {
-  font-size: 0.95rem;
-  font-weight: bold;
-  color: var(--sub-color);
 }
 
 /* カード */
@@ -159,13 +130,13 @@ main {
   border-radius: 18px;
   padding: 26px;
   margin-bottom: 24px;
-  box-shadow: 0 4px 0 #f4e6d8;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.08);
 }
 
 h2 {
   font-size: 1.3rem;
   color: var(--main-dark);
-  border-bottom: 3px solid #ffd5a5;
+  border-bottom: 3px solid var(--bg-color);
   padding-bottom: 6px;
   margin-bottom: 18px;
 }
@@ -209,7 +180,7 @@ h2 {
 
 .btn-sub {
   background-color: var(--sub-color);
-  box-shadow: 0 4px 0 #378177;
+  box-shadow: 0 4px 0 #1f5c55;
 }
 
 /* 地図埋め込み枠 */
@@ -269,7 +240,7 @@ h2 {
   padding: 12px 14px;
   font-size: 1rem;
   font-family: inherit;
-  border: 2px solid #e3d3c3;
+  border: 2px solid var(--border-color);
   border-radius: 10px;
   background-color: #fffdf9;
 }
@@ -287,8 +258,8 @@ h2 {
 
 /* フッター */
 .site-footer {
-  background-color: #fff5e4;
-  border-top: 2px solid #ffd5a5;
+  background-color: var(--white);
+  border-top: 2px solid #d99b00;
   padding: 24px 0;
   text-align: center;
   font-size: 0.92rem;
@@ -297,9 +268,6 @@ h2 {
 
 /* スマホ向け調整（比率は維持） */
 @media (max-width: 650px) {
-  .illustration-strip {
-    grid-template-columns: 1fr;
-  }
   .site-title {
     font-size: 2.5rem;
   }
