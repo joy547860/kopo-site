@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ファッションコポ｜函館市の小さな衣料品店</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-subtitle">日々の生活に彩りを♪60代からのあったらいいなをお手伝いします♪</p>
+      <div class="site-title"><a href="index.html">ファッションコポ</a></div>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <ul>
+          <li><a href="index.html" class="current">トップ</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+          <li><a href="news.html">お知らせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>ゆったり選べる、<br>毎日の暮らしの衣料品店</h1>
+      <p class="hero-lead">婦人服・肌着・靴下・タオルなど、<br>着心地がよく長く使える品をご用意しています。</p>
+    </section>
+
+    <!-- ゆるかわイラスト（靴下・Tシャツ・タオル） -->
+    <section class="illustration-strip" aria-label="取り扱いアイテムのイメージ">
+      <div class="illust-card">
+        <svg viewBox="0 0 120 120" role="img" aria-label="靴下のイラスト">
+          <path d="M46 20 H74 V68 C74 82 68 94 52 98 C38 101 26 92 28 80 C30 70 40 69 46 66 Z" fill="#ffb5a7" stroke="#5c4742" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M46 20 H74 V33 H46 Z" fill="#fff7ed" stroke="#5c4742" stroke-width="4"/>
+          <circle cx="56" cy="82" r="4" fill="#fff7ed"/>
+          <circle cx="43" cy="86" r="3" fill="#fff7ed"/>
+        </svg>
+        <p class="illust-label">あったか靴下</p>
+      </div>
+
+      <div class="illust-card">
+        <svg viewBox="0 0 120 120" role="img" aria-label="Tシャツのイラスト">
+          <path d="M38 24 L18 40 L30 58 L40 50 V96 H80 V50 L90 58 L102 40 L82 24 L71 32 C67 39 53 39 49 32 Z" fill="#90e0d0" stroke="#3d5a55" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="60" cy="64" r="7" fill="#fff7ed"/>
+        </svg>
+        <p class="illust-label">らくちんTシャツ</p>
+      </div>
+
+      <div class="illust-card">
+        <svg viewBox="0 0 120 120" role="img" aria-label="タオルのイラスト">
+          <rect x="24" y="34" width="72" height="54" rx="12" fill="#ffe082" stroke="#6b5832" stroke-width="4"/>
+          <line x1="36" y1="34" x2="36" y2="88" stroke="#6b5832" stroke-width="3" stroke-dasharray="5 5"/>
+          <line x1="84" y1="34" x2="84" y2="88" stroke="#6b5832" stroke-width="3" stroke-dasharray="5 5"/>
+          <circle cx="60" cy="61" r="8" fill="#ff8a75"/>
+        </svg>
+        <p class="illust-label">ふんわりタオル</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>お店の基本情報</h2>
+      <dl class="info-list">
+        <dt>営業日</dt>
+        <dd>平日のみ</dd>
+        <dt>定休日</dt>
+        <dd>土日祝日</dd>
+        <dt>営業時間</dt>
+        <dd>10:00〜16:00</dd>
+        <dt>電話番号</dt>
+        <dd><a href="tel:09012700548">090-1270-0548</a></dd>
+        <dt>住所</dt>
+        <dd>〒040-0014 北海道函館市中島町25-14<br>（3月からの移転先）</dd>
+      </dl>
+
+      <a href="contact.html" class="btn">メールで問い合わせをする</a>
+    </section>
+
+    <section class="card">
+      <h2>店舗マップ（3月からの移転先）</h2>
+      <div class="map-box">
+        <iframe
+          src="https://maps.google.co.jp/maps?q=北海道函館市中島町25-14&output=embed&t=m&z=17"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="ファッションコポ（北海道函館市中島町25-14）の地図">
+        </iframe>
+      </div>
+      <p class="map-note">
+        <a href="https://www.google.com/maps/search/?api=1&query=北海道函館市中島町25-14" target="_blank" rel="noopener noreferrer">Googleマップアプリで開く</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>最新のお知らせ</h2>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">2026年12月</span>
+          ホームページを公開しました。3月からの移転先（函館市中島町25-14）のご案内も掲載しています。
+        </li>
+      </ul>
+      <a href="news.html" class="btn btn-sub">お知らせ一覧を見る</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; ファッションコポ</p>
+    </div>
+  </footer>
+
+</body>
+</html>
