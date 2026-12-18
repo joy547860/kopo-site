@@ -123,6 +123,39 @@ main {
   color: #3a3432;
 }
 
+/* 商品写真：横に4枚（サイズ統一・切れない表示） */
+.photo-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.photo-card {
+  background-color: var(--white);
+  border: 2px solid var(--border-color);
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.08);
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background-color: var(--white);
+  padding: 6px;
+  display: block;
+}
+
+.photo-card figcaption {
+  padding: 8px 6px;
+  font-size: 0.92rem;
+  font-weight: bold;
+  color: var(--main-dark);
+}
+
 /* カード */
 .card {
   background-color: var(--white);
@@ -156,6 +189,33 @@ h2 {
 .info-list dd {
   border-bottom: 1px dashed var(--border-color);
   padding-bottom: 8px;
+}
+
+/* 会社沿革の年表デザイン */
+.history-list {
+  display: grid;
+  grid-template-columns: 155px 1fr;
+  gap: 14px 18px;
+}
+
+.history-list dt {
+  font-weight: bold;
+  color: var(--main-dark);
+  border-left: 4px solid var(--bg-color);
+  padding-left: 10px;
+  line-height: 1.4;
+}
+
+.history-year {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: normal;
+  color: #666;
+}
+
+.history-list dd {
+  border-bottom: 1px dashed var(--border-color);
+  padding-bottom: 10px;
 }
 
 /* ボタン */
@@ -268,6 +328,10 @@ h2 {
 
 /* スマホ向け調整（比率は維持） */
 @media (max-width: 650px) {
+  .photo-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
   .site-title {
     font-size: 2.5rem;
   }
@@ -280,11 +344,20 @@ h2 {
   .hero-lead {
     font-size: 1.25rem;
   }
-  .info-list {
+  .info-list,
+  .history-list {
     grid-template-columns: 1fr;
     gap: 4px;
   }
-  .info-list dd {
+  .info-list dd,
+  .history-list dd {
     margin-bottom: 12px;
+  }
+  .history-year {
+    display: inline;
+    margin-left: 4px;
+  }
+  .history-list dd {
+    padding-left: 14px;
   }
 }
