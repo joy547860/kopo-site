@@ -46,7 +46,7 @@ a {
 /* サブタイトル：1.5倍 */
 .site-subtitle {
   font-size: 2.5rem;
-  color: var(--main-dark);
+  color: #008000;
   font-weight: bold;
   margin-bottom: 6px;
   letter-spacing: 0.03em;
