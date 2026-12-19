@@ -347,12 +347,18 @@ h2 {
   color: #d99b00;
 }
 
-/* スマホ向け調整 */
+/* スマホでは3枚ずつ2段にする */
 @media (max-width: 650px) {
   .photo-row {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
   }
+  .photo-card figcaption {
+    font-size: 0.72rem;
+    padding: 5px 2px;
+  }
+  /* （他のスマホ用指定はそのままでOK） */
+}
   .site-title {
     font-size: 2.5rem;
   }
